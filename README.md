@@ -76,6 +76,8 @@ To provide an interactive tool that:
 
 ---
 
-## 🖼 Screenshots / Demos
-!
-(https://raw.githubusercontent.com/rishikesh199/Car_Sales_Dashboard/main/Car_Sales)
+## 🖼 Screenshots / Demo
+
+![Car Sales_RDX](https://raw.githubusercontent.com/rishikesh199/Car_sales/main/Car_sales_RDX.png).
+
+![Car Sales](https://raw.githubusercontent.com/rishikesh199/Car_sales/main/Car_Sales.png)
