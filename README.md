@@ -2,6 +2,10 @@
 
 An interactive Power BI dashboard designed to analyze car sales performance across regions. It provides real-time insights into total sales, orders, customers, and visual breakdowns by paint color, deal size, and geography.
 
+👉 **Click below to open the live Power BI report:**
+
+[![View Car Sales Report](https://img.shields.io/badge/Power%20BI-Open%20Car%20Sales%20Dashboard-blue)](https://app.powerbi.com/view?r=eyJrIjoiMjM5MTdlYmQtMGE4MC00NWZkLThjZTItYTY2MmYwODk5Mjc4IiwidCI6ImM2MDAxOTk3LWQ4MzEtNDY3Zi05NDZhLThhZWU1ZDc0NmQ1NCJ9)
+
 ---
 
 ## 📝 Short Description / Purpose
